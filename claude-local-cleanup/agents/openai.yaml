@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude 本机清理与标识重置"
+  short_description: "先列出清理建议与影响，逐项选择凭据、应用标识和站点数据，保护项目及备份"
+  default_prompt: "使用 $claude-local-cleanup 先检查本机 Claude 数据，列出可选清单、建议和影响，等我选择范围后执行并复查。"
